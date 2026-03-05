@@ -1,4 +1,4 @@
-# SparseMatrix-Operations-CPP
+#SparseMatrix-Operations-CPP
 
 Ce projet propose une implémentation en C++ des matrices creuses en utilisant une structure de listes chaînées croisées.
 
